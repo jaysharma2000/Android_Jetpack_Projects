@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "673726421484",
+    "project_id": "bookmyslot-jetpack",
+    "storage_bucket": "bookmyslot-jetpack.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673726421484:android:93435c9def06f77c28c8c9",
+        "android_client_info": {
+          "package_name": "com.sharma.bookmyslot_jetpack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "673726421484-jn80qmg0r4vla78ram98jpaltkbbg636.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sharma.bookmyslot_jetpack",
+            "certificate_hash": "fd4c76cd4d308ef0d265f246fd9926b65154eaf9"
+          }
+        },
+        {
+          "client_id": "673726421484-44f9v71e52kd1265h1q3pq0hd6d27gkm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqo63P_L2ekpk_r_zFNgUq3jVIzcyHP0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "673726421484-44f9v71e52kd1265h1q3pq0hd6d27gkm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
